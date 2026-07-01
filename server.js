@@ -6,6 +6,10 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
+const emptyIssues = {
+    issues: []
+}
+
 const issuesResponse = {
   "issues": [
     {
@@ -104,7 +108,7 @@ const issuesResponse = {
 
 
 app.get('/rest/api/3/search/jql', (req, res) => {
-  res.json(issuesResponse);
+  res.json(emptyIssues);
 });
 
 app.listen(PORT, () => {
