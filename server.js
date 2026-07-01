@@ -102,6 +102,10 @@ const issuesResponse = {
   "isLast": true
 }
 
+app.get('/', (req, res) => {
+    res.send("Ok");
+})
+
 app.get('/rest/api/3/search/jql', (req, res) => {
   res.json(issuesResponse);
 });
